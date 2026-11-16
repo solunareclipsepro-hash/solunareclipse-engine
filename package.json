@@ -1,0 +1,17 @@
+{
+  "name": "solunareclipse-engine",
+  "version": "1.0.0",
+  "description": "Moteur besselien des calculateurs d'éclipses de solunareclipse.com (2026, 2027, 2028)",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "test": "node test/check.mjs",
+    "example": "node examples/tarifa.mjs"
+  },
+  "keywords": ["eclipse", "besselian elements", "astronomy", "solar eclipse", "2026", "2027", "2028"],
+  "author": "Emmanuel Magon",
+  "license": "MIT",
+  "homepage": "https://solunareclipse.com/fr/calculateur-2027",
+  "engines": { "node": ">=18" }
+}
