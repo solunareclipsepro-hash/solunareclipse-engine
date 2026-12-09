@@ -1,5 +1,5 @@
 /**
- * Éclipse annulaire du 26 janvier 2028 — éléments X. Jubier
+ * Éclipse annulaire du 26 janvier 2028 — éléments NASA/GSFC (F. Espenak)
  *
  * FICHIER GÉNÉRÉ — ne pas modifier à la main.
  * Extrait de public/eclipse-calculator-2028.html (https://solunareclipse.com/eclipse-calculator-2028.html)
@@ -11,24 +11,25 @@ var D2R = Math.PI / 180;
 var R2D = 180 / Math.PI;
 
 /* =========================================================
-   BESSELIAN ELEMENTS — 2028 Jan 26 (Saros 141)
-   Éclipse annulaire — éléments officiels Xavier Jubier
-   xjubier.free.fr/site_pages/solar_eclipses/ASE_2028_GoogleMapFull.html
-   t0 = 15.0 TDT hours, DeltaT = 76.3 s
-   Maximum : 15h07m42.6s UT — gamma = 0.39015
+   BESSELIAN ELEMENTS — NASA/GSFC — 2028 Jan 26 (Saros 141)
+   Éclipse annulaire — Source: eclipse.gsfc.nasa.gov — Fred Espenak
+   eclipse.gsfc.nasa.gov/SEbeselm/SEbeselm2001/SE2028Jan26Abeselm.html
+   Ephemerides: VSOP87/ELP2000-85, DeltaT = 71.9 s
+   t0 = 15.000 TDT hours (valides de 12.00 à 18.00 TDT)
+   Maximum : 15h07m46.5s UT — gamma = 0.3901
    Trajet : Pacifique → Amérique du Sud → Atlantique → Péninsule ibérique
    ========================================================= */
 var B = {
   t0:  15.0,
-  DT:  76.3 / 3600,
-  x:   [-0.20528300,  0.47425699, -0.00003900, -0.00000527],
-  y:   [ 0.34028000,  0.17385870,  0.00009680, -0.00000209],
-  d:   [-18.72825050,  0.01007400,  0.00000500,  0.0       ],
-  l1:  [ 0.57411700,  0.00004200, -0.00000990,  0.0       ],
-  l2:  [ 0.02784000,  0.00004180, -0.00000990,  0.0       ],
-  mu:  [ 41.89128113, 14.99895954,  0.00000000,  0.0       ],
-  tf1: 0.00475010,
-  tf2: 0.00472640
+  DT:  71.9 / 3600,
+  x:   [-0.205226,  0.4742711, -0.0000377, -0.0000070],
+  y:   [ 0.340278,  0.1738579,  0.0000968, -0.0000020],
+  d:   [-18.72825,  0.010073,   0.000005,   0.0      ],
+  l1:  [ 0.574116,  0.0000420, -0.0000099,  0.0      ],
+  l2:  [ 0.027839,  0.0000418, -0.0000099,  0.0      ],
+  mu:  [ 41.89120,  14.998972,  0.0,        0.0      ],
+  tf1: 0.0047501,
+  tf2: 0.0047264
 };
 
 function poly(coef, t) {

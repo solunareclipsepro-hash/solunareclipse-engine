@@ -8,7 +8,7 @@ Trois éclipses, celles du « trio ibérique » :
 |---|---|---|
 | `eclipse2026` | totale, 12 août 2026 | NASA/GSFC, F. Espenak |
 | `eclipse2027` | totale, 2 août 2027 | NASA/GSFC, F. Espenak |
-| `eclipse2028` | annulaire, 26 janvier 2028 | X. Jubier |
+| `eclipse2028` | annulaire, 26 janvier 2028 | NASA/GSFC, F. Espenak |
 
 **Ce dépôt publie le code qui tourne sur le site, pas une réécriture.** Les fichiers de `src/eclipse-20XX.mjs` sont extraits automatiquement des calculateurs servis en ligne. Les horaires que vous lisez sur solunareclipse.com sortent de ces lignes-là.
 
@@ -69,7 +69,7 @@ Le contrôle 2 a trouvé un vrai défaut le 19 août 2026. Le terme `1,002738 ×
 
 Code sous licence MIT. Si vous l'utilisez pour publier des horaires, un lien vers [solunareclipse.com](https://solunareclipse.com) est apprécié.
 
-Les éléments besseliens 2026 et 2027 sont ceux de Fred Espenak (NASA/GSFC), ceux de 2028 de Xavier Jubier.
+Les éléments besseliens des trois éclipses sont ceux de Fred Espenak (NASA/GSFC), publiés sur [eclipse.gsfc.nasa.gov](https://eclipse.gsfc.nasa.gov).
 
 Les tables d'horaires ville par ville produites par ce moteur sont publiées en données ouvertes (CSV, JSON, CC BY 4.0) sur [solunareclipse.com/fr/donnees](https://solunareclipse.com/fr/donnees).
 

@@ -83,6 +83,8 @@ if (!OFFLINE) {
     { year: 2027, nom: 'Tarifa', lat: 36.0016, lon: -5.6094 },
     { year: 2027, nom: 'Louxor', lat: 25.6872, lon: 32.6396 },
     { year: 2028, nom: 'Séville', lat: 37.3891, lon: -5.9845 },
+    { year: 2028, nom: 'Faro', lat: 37.0194, lon: -7.9322 },
+    { year: 2028, nom: 'Manaus', lat: -3.12, lon: -60.02 },
   ];
   for (const v of VILLES) {
     const url = `https://opale.imcce.fr/api/v1/phenomena/eclipses/10/gregorian,${E[v.year].date}?observer=${v.lat},${v.lon},0`;
